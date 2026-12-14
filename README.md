@@ -1,6 +1,6 @@
 # 3-STAGE-OSCILLATOR-
-## REG NUM :
-## NAME :
+## REG NUM : 212226370005
+## NAME : SATHANA K
 
 ## Aim: To Design CMOS 3 stage oscillator and OP analysis.
 
@@ -40,6 +40,7 @@ Net list and Run in the simulation window to start the Simulation.
 When simulation finishes, the transient automatically will be popped up along file.
 
 ## waveform:
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/82257c47-074a-4aae-871b-636d00ba312c" />
 
 
 ## Result:
